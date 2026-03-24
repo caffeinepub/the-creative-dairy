@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+    /* App background: #F5F7FA very light grayish blue */
+    --background: 0.975 0.008 252;
+    /* Card: white */
+    --card: 1 0 0;
+    --card-foreground: 0.195 0.01 270;
+    --popover: 1 0 0;
+    --popover-foreground: 0.195 0.01 270;
+    /* Foreground / heading text: #111827 */
+    --foreground: 0.195 0.01 270;
+    /* Primary brand: #1F6FB2 */
+    --primary: 0.495 0.126 248;
+    --primary-foreground: 1 0 0;
+    /* Secondary */
+    --secondary: 0.955 0.025 228;
+    --secondary-foreground: 0.495 0.126 248;
+    /* Muted: #6B7280 */
+    --muted: 0.92 0.008 252;
+    --muted-foreground: 0.535 0.01 280;
+    /* Accent: active nav #CFE8FF */
+    --accent: 0.92 0.038 228;
+    --accent-foreground: 0.435 0.115 248;
+    /* Destructive */
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+    /* Border: #E6E9EF */
+    --border: 0.92 0.008 252;
+    --input: 0.92 0.008 252;
+    --ring: 0.495 0.126 248;
+    /* Charts: blue and green */
+    --chart-1: 0.495 0.126 248;
+    --chart-2: 0.585 0.135 145;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    /* Sidebar: light blue tint */
+    --sidebar: 0.96 0.02 228;
+    --sidebar-foreground: 0.195 0.01 270;
+    --sidebar-primary: 0.495 0.126 248;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.92 0.038 228;
+    --sidebar-accent-foreground: 0.435 0.115 248;
+    --sidebar-border: 0.88 0.018 228;
+    --sidebar-ring: 0.495 0.126 248;
+    /* Success */
+    --success: 0.488 0.127 145;
+    --success-bg: 0.962 0.022 148;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
